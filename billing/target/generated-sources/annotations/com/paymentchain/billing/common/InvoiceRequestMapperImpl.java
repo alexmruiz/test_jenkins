@@ -9,8 +9,8 @@ import org.springframework.stereotype.Component;
 
 @Generated(
     value = "org.mapstruct.ap.MappingProcessor",
-    date = "2026-12-01T17:50:11+0100",
-    comments = "version: 1.5.5.Final, compiler: Eclipse JDT (IDE) 3.46.200.v20261008-1115, environment: Java 25.0.4.1 (Eclipse Adoptium)"
+    date = "2026-12-06T18:02:56+0100",
+    comments = "version: 1.5.5.Final, compiler: javac, environment: Java 21.0.13.1 (Ubuntu)"
 )
 @Component
 public class InvoiceRequestMapperImpl implements InvoiceRequestMapper {
@@ -24,9 +24,9 @@ public class InvoiceRequestMapperImpl implements InvoiceRequestMapper {
         Invoice invoice = new Invoice();
 
         invoice.setCustomerId( source.getCustomer() );
-        invoice.setAmount( source.getAmount() );
-        invoice.setDetail( source.getDetail() );
         invoice.setNumber( source.getNumber() );
+        invoice.setDetail( source.getDetail() );
+        invoice.setAmount( source.getAmount() );
 
         return invoice;
     }
@@ -54,9 +54,9 @@ public class InvoiceRequestMapperImpl implements InvoiceRequestMapper {
         InvoiceRequest invoiceRequest = new InvoiceRequest();
 
         invoiceRequest.setCustomer( source.getCustomerId() );
-        invoiceRequest.setAmount( source.getAmount() );
-        invoiceRequest.setDetail( source.getDetail() );
         invoiceRequest.setNumber( source.getNumber() );
+        invoiceRequest.setDetail( source.getDetail() );
+        invoiceRequest.setAmount( source.getAmount() );
 
         return invoiceRequest;
     }

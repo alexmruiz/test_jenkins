@@ -9,8 +9,8 @@ import org.springframework.stereotype.Component;
 
 @Generated(
     value = "org.mapstruct.ap.MappingProcessor",
-    date = "2026-12-01T17:50:12+0100",
-    comments = "version: 1.5.5.Final, compiler: Eclipse JDT (IDE) 3.46.200.v20261008-1115, environment: Java 25.0.4.1 (Eclipse Adoptium)"
+    date = "2026-12-06T18:02:56+0100",
+    comments = "version: 1.5.5.Final, compiler: javac, environment: Java 21.0.13.1 (Ubuntu)"
 )
 @Component
 public class InvoiceResponseMapperImpl implements InvoiceResponseMapper {
@@ -25,9 +25,9 @@ public class InvoiceResponseMapperImpl implements InvoiceResponseMapper {
 
         invoiceResponse.setCustomer( source.getCustomerId() );
         invoiceResponse.setInvoiceId( source.getId() );
-        invoiceResponse.setAmount( source.getAmount() );
-        invoiceResponse.setDetail( source.getDetail() );
         invoiceResponse.setNumber( source.getNumber() );
+        invoiceResponse.setDetail( source.getDetail() );
+        invoiceResponse.setAmount( source.getAmount() );
 
         return invoiceResponse;
     }
@@ -56,9 +56,9 @@ public class InvoiceResponseMapperImpl implements InvoiceResponseMapper {
 
         invoice.setCustomerId( srr.getCustomer() );
         invoice.setId( srr.getInvoiceId() );
-        invoice.setAmount( srr.getAmount() );
-        invoice.setDetail( srr.getDetail() );
         invoice.setNumber( srr.getNumber() );
+        invoice.setDetail( srr.getDetail() );
+        invoice.setAmount( srr.getAmount() );
 
         return invoice;
     }
